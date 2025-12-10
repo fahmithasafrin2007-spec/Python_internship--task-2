@@ -38,8 +38,7 @@ How to Run
 
 1. Clone the repository:
 
-git clone https://github.com/yourusername/your-repo-name.git
-
+https://github.com/fahmithasafrin2007-spec/Python_internship--task-2.git
 
 
 Learnings
