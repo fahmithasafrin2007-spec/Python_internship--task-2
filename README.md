@@ -51,4 +51,3 @@ Basic portfolio analytics
 
 Visualization with matplotlib
 
-It is enough to give readme
